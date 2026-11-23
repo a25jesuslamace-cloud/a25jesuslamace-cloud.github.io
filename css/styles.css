@@ -1,0 +1,270 @@
+/* ==========================================================================
+   1. RESETEO DE ESTILOS CSS AL COMIENZO (Requisito 8)
+   ========================================================================== */
+
+/* Elimina márgenes y rellenos por defecto y establece el modelo de caja */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   2. ESTILOS GENERALES DEL CUERPO DE LA PÁGINA
+   ========================================================================== */
+
+/* Configura la tipografía, fondo gris claro en RGB y disposición en columna */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(242, 244, 247);
+    color: rgb(33, 37, 41);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   3. CLASE COMPARTIDA PARA HEADER Y FOOTER (Requisito 7)
+   ========================================================================== */
+
+/* Aplica el fondo azul en formato OKLCH y texto centrado a cabecera y pie */
+.franja-web {
+    background-color: oklch(54% 0.16 250);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Ajuste específico de margen superior y tamaño de texto para el pie de página */
+footer.franja-web {
+    margin-top: auto;
+    padding: 15px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   4. FORMATO Y GRADIENTE PARA EL NOMBRE DEL ALUMNO CON ID (Requisitos 5 y 6)
+   ========================================================================== */
+
+/* Aplica degradado en la misma tonalidad azul de la página al nombre del alumno */
+#nombre-alumno {
+    display: inline-block;
+    padding: 10px 30px;
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(90deg, oklch(38% 0.14 250), oklch(64% 0.15 250), oklch(38% 0.14 250));
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================================
+   5. BARRA DE NAVEGACIÓN PRINCIPAL
+   ========================================================================== */
+
+/* Franja azul oscuro debajo de la cabecera para los enlaces principales */
+.menu-principal {
+    background-color: oklch(40% 0.14 250);
+    text-align: center;
+    padding: 12px 0;
+}
+
+/* Estilo de los enlaces dentro de la barra de navegación principal */
+.menu-principal a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Cambio suave de color al pasar el cursor sobre los enlaces del menú */
+.menu-principal a:hover {
+    background-color: oklch(54% 0.16 250);
+}
+
+/* ==========================================================================
+   6. CONTENEDOR CENTRAL TIPO TARJETA BLANCA (DISEÑO INICIO Y HORARIO)
+   ========================================================================== */
+
+/* Bloque blanco centrado con bordes redondeados y sombra suave como en el PDF */
+.tarjeta-central {
+    background-color: rgb(255, 255, 255);
+    width: 92%;
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Estilo del encabezado principal dentro de la tarjeta blanca */
+.tarjeta-central h2 {
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+    color: rgb(25, 35, 50);
+}
+
+/* Estilo de los párrafos informativos dentro de la tarjeta blanca */
+.tarjeta-central p {
+    font-size: 1rem;
+    margin-bottom: 24px;
+    color: rgb(70, 80, 90);
+}
+
+/* Dimensiones y centrado de la ilustración portada en la página de inicio */
+.logo-portada {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+   7. DISEÑO DE LA TABLA DEL HORARIO DE CLASE (Requisitos 9 y 10)
+   ========================================================================== */
+
+/* Tabla con celdas separadas y doble borde exterior como la imagen de ejemplo */
+.tabla-horario {
+    width: 100%;
+    margin: 15px auto;
+    border-collapse: separate;
+    border-spacing: 8px;
+    border: 4px double oklch(45% 0.14 250);
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+/* Encabezados de los días de la semana en cursiva y negrita */
+.tabla-horario th {
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px 6px;
+    color: rgb(30, 35, 45);
+    font-size: 1rem;
+}
+
+/* Estilo general de las celdas de módulos del horario */
+.tabla-horario td {
+    padding: 12px 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    border-radius: 4px;
+    color: rgb(25, 25, 30);
+}
+
+/* Columna izquierda de franjas horarias sin fondo de color */
+.tabla-horario td.hora {
+    font-weight: normal;
+    color: rgb(65, 70, 80);
+    background-color: transparent;
+    white-space: nowrap;
+}
+
+/* Fila horizontal del recreo con tono pastel suave y legible */
+.mod-recreo {
+    background-color: oklch(86% 0.11 330);
+    letter-spacing: 3px;
+    font-size: 0.95rem;
+}
+
+/* Clase para el módulo SIOPR (verde agua pastel) */
+.mod-siopr {
+    background-color: oklch(84% 0.11 165);
+}
+
+/* Clase para el módulo APLWE (lila rosado pastel) */
+.mod-aplwe {
+    background-color: oklch(85% 0.11 310);
+}
+
+/* Clase para el módulo SERRE (azul lavanda pastel) */
+.mod-serre {
+    background-color: oklch(83% 0.10 275);
+}
+
+/* Clase para el módulo AN06312 (azul celeste suave) */
+.mod-an06312 {
+    background-color: oklch(85% 0.10 230);
+}
+
+/* Clase para el módulo SEGIN (naranja melocotón suave) */
+.mod-segin {
+    background-color: oklch(83% 0.12 45);
+}
+
+/* Clase para el módulo IPE II (verde lima pastel) */
+.mod-ipe {
+    background-color: oklch(86% 0.12 130);
+}
+
+/* Clase para el módulo IP GM / PI (amarillo crema suave) */
+.mod-ip {
+    background-color: oklch(89% 0.12 95);
+}
+
+/* Clase para Tutoría Dual Docente / PI (turquesa claro suave) */
+.mod-tutoria {
+    background-color: oklch(86% 0.09 200);
+}
+
+/* ==========================================================================
+   8. ESTILOS BASE PARA EL RESTO DE PÁGINAS DEL PROYECTO (SIN MODIFICAR HTML)
+   ========================================================================== */
+
+/* Da formato limpio a cabeceras genéricas en las subpáginas del proyecto */
+body > header:not(.franja-web) {
+    background-color: oklch(54% 0.16 250);
+    color: rgb(255, 255, 255);
+    padding: 18px;
+    text-align: center;
+}
+
+/* Da formato limpio a menús genéricos con listas en las subpáginas */
+body > nav:not(.menu-principal) {
+    background-color: oklch(40% 0.14 250);
+    padding: 10px 20px;
+}
+
+/* Alinea los elementos de lista del menú de las subpáginas */
+body > nav:not(.menu-principal) ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Estilo de los enlaces en los menús de las subpáginas */
+body > nav:not(.menu-principal) a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contenedor principal para las subpáginas del proyecto */
+body > main:not(.tarjeta-central) {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Pie de página para las subpáginas del proyecto */
+body > footer:not(.franja-web) {
+    background-color: oklch(54% 0.16 250);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 14px;
+    margin-top: auto;
+}

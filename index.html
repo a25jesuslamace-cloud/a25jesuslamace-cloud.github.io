@@ -2,40 +2,50 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <meta name="description" content="Página principal de las prácticas de Optativa">
     <meta name="author" content="Jesus Lama">
-    <meta name="description" content="Página principal del proyecto web.">
-    <meta name="keywords" content="proyecto, desarrollo web, restaurante, horario, formularios">
-    <title>Inicio - Proyecto de Desarrollo Web</title>
+    <meta name="keywords" content="html, lenguaje, lenguaje de marcado, código html, etiqueta">
+    <title>Página principal de Prácticas de Lenguaje de Marcas.</title>
 </head>
 <body>
 
-<header>
-    <h1>Proyecto de Desarrollo Web</h1>
-</header>
+    <header class="franja-web">
+        <h1 id="nombre-alumno">Jesus Lama</h1>
+    </header>
 
-<nav>
-    <ul>
-        <li><a href="restaurante/index.html">Restaurante Sabor Tradicional</a></li>
-        <li><a href="horario_clase.html">Horario de Clase</a></li>
-        <li><a href="formularios/index.html">Formularios del Proyecto</a></li>
-    </ul>
-</nav>
+    <nav class="menu-principal">
+        <a href="restaurante/index.html">Restaurante</a>
+        <a href="horario_clase.html">Horario del Módulo</a>
+        <a href="formularios/index.html">Formulario</a>
+    </nav>
 
-<main>
-    <section>
-        <h2>Bienvenido al Proyecto</h2>
-        <p>Esta es la página principal del proyecto. Seleccione una de las siguientes opciones:</p>
-        <ul>
-            <li><a href="restaurante/index.html">Ir al Restaurante Sabor Tradicional</a></li>
-            <li><a href="horario_clase.html">Ver Horario de Clase</a></li>
-            <li><a href="formularios/index.html">Ver Formularios de Inscripción y Cuestionario</a></li>
-        </ul>
-    </section>
-</main>
+    <main class="tarjeta-central">
+        <h2>Bienvenido</h2>
+        <p>Página donde se muestran las prácticas del módulo Lenguaje de Marcas.</p>
 
-<footer>
-    <p>© 2026 Jesus Lama - Proyecto Desarrollo Web</p>
-</footer>
+        <svg class="logo-portada" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lenguaje de marcas HTML, JavaScript y CSS">
+            <rect width="260" height="260" rx="12" fill="#f7ca44"/>
+            <text x="130" y="55" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1e1e1e">Lenguaje</text>
+            <text x="130" y="85" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1e1e1e">de marcas</text>
+            <text x="130" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#333333">{.js}</text>
+            <text x="130" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1e1e1e">JavaScript</text>
+            <rect x="46" y="142" width="38" height="44" rx="4" fill="#e44d26"/>
+            <text x="65" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1e1e1e">HTML</text>
+            <text x="65" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">5</text>
+            <rect x="176" y="142" width="38" height="44" rx="4" fill="#264de4"/>
+            <text x="195" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1e1e1e">CSS</text>
+            <text x="195" y="172" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">3</text>
+            <rect x="40" y="190" width="52" height="45" fill="#ffffff" stroke="#1e1e1e" stroke-width="3"/>
+            <rect x="92" y="162" width="76" height="73" fill="#ffffff" stroke="#1e1e1e" stroke-width="3"/>
+            <rect x="168" y="190" width="52" height="45" fill="#ffffff" stroke="#1e1e1e" stroke-width="3"/>
+        </svg>
+    </main>
+
+    <footer class="franja-web">
+        <p>&copy; 2026 Mi Web Personal</p>
+    </footer>
 
 </body>
 </html>

@@ -2,32 +2,33 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Jesus Lama">
     <meta name="description" content="Horario escolar del curso.">
     <meta name="keywords" content="horario, clase, asignaturas, profesores">
     <title>Horario de Clase - Proyecto Desarrollo Web</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
 </head>
 <body>
 
-<header>
-    <h1>Horario de Clase</h1>
-</header>
+    <header class="franja-web">
+        <h1 id="nombre-alumno">Jesus Lama</h1>
+    </header>
 
-<nav>
-    <ul>
-        <li><a href="index.html">Volver al Inicio del Proyecto</a></li>
-        <li><a href="restaurante/index.html">Ir al Restaurante</a></li>
-        <li><a href="formularios/index.html">Ir a Formularios</a></li>
-    </ul>
-</nav>
+    <nav class="menu-principal">
+        <a href="index.html">Inicio</a>
+        <a href="restaurante/index.html">Restaurante</a>
+        <a href="horario_clase.html">Horario del Módulo</a>
+        <a href="formularios/index.html">Formulario</a>
+    </nav>
 
-<main>
-    <section>
-        <h2>Horario Escolar</h2>
-        <table border="1" style="border-collapse: collapse;">
+    <main class="tarjeta-central">
+        <h2>HORARIO CURSO 2025/26</h2>
+
+        <table class="tabla-horario">
             <thead>
                 <tr>
-                    <th>Horario</th>
+                    <th></th>
                     <th>Lunes</th>
                     <th>Martes</th>
                     <th>Miércoles</th>
@@ -37,69 +38,59 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>8:15 - 9:15</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
-                    <td>AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
-                    <td>SEGIN<br>(Antonio Jesús López García)</td>
-                    <td>SEGIN<br>(Antonio Jesús López García)</td>
+                    <td class="hora">8:15 - 9:15</td>
+                    <td class="mod-siopr">SIOPR<br>(Manuel González Amate)</td>
+                    <td rowspan="2" class="mod-siopr">SIOPR<br>(Manuel González Amate)</td>
+                    <td class="mod-an06312">AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
+                    <td rowspan="2" class="mod-segin">SEGIN<br>(Antonio Jesús López García)</td>
+                    <td rowspan="2" class="mod-segin">SEGIN<br>(Antonio Jesús López García)</td>
                 </tr>
                 <tr>
-                    <td>9:15 - 10:15</td>
-                    <td>APLWE<br>(Rafael Ernesto Escobar Zurita)<br>Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
-                    <td>APLWE<br>(Rafael Ernesto Escobar Zurita)</td>
-                    <td>SEGIN<br>(Antonio Jesús López García)</td>
-                    <td>SEGIN<br>(Antonio Jesús López García)</td>
+                    <td class="hora">9:15 - 10:15</td>
+                    <td class="mod-aplwe">APLWE<br>(Rafael Ernesto Escobar Zurita)<br>Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)</td>
+                    <td class="mod-aplwe">APLWE<br>(Rafael Ernesto Escobar Zurita)</td>
                 </tr>
                 <tr>
-                    <td>10:15 - 11:15</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)<br>Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)</td>
-                    <td>IP GM<br>(Clara Ruiz Roldán)</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
-                    <td>AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
+                    <td class="hora">10:15 - 11:15</td>
+                    <td class="mod-serre">SERRE<br>(Francisco José Aranda Serrano)<br>Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)</td>
+                    <td class="mod-ip">IP GM<br>(Clara Ruiz Roldán)</td>
+                    <td class="mod-serre">SERRE<br>(Francisco José Aranda Serrano)</td>
+                    <td class="mod-siopr">SIOPR<br>(Manuel González Amate)</td>
+                    <td class="mod-an06312">AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
                 </tr>
                 <tr>
-                    <td>11:15 - 11:45</td>
-                    <td>Tutoría para tareas administrativas<br>(Antonio Jesús López García)</td>
-                    <td>---</td>
-                    <td>Tutoría para tareas administrativas<br>(Antonio Jesús López García)</td>
-                    <td>Tutoría con alumnado (Bachillerato/Formac. Profes.)<br>(Antonio Jesús López García)</td>
-                    <td>Tutoría con alumnado (Bachillerato/Formac. Profes.)<br>(Antonio Jesús López García)</td>
+                    <td class="hora">11:15 - 11:45</td>
+                    <td colspan="5" class="mod-recreo">RECREO</td>
                 </tr>
                 <tr>
-                    <td>11:45 - 12:45</td>
-                    <td>Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)<br>PI<br>(Manuel González Amate)</td>
-                    <td>IPE II<br>(Matilde Navarro León)</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)</td>
-                    <td>IPE II<br>(Matilde Navarro León)</td>
+                    <td class="hora">11:45 - 12:45</td>
+                    <td class="mod-tutoria">Tutoría Dual Docente (art.11)<br>(Miguel Ángel Ruiz Díaz)<br>PI<br>(Manuel González Amate)</td>
+                    <td class="mod-ipe">IPE II<br>(Matilde Navarro León)</td>
+                    <td class="mod-siopr">SIOPR<br>(Manuel González Amate)</td>
+                    <td class="mod-serre">SERRE<br>(Francisco José Aranda Serrano)</td>
+                    <td class="mod-ipe">IPE II<br>(Matilde Navarro León)</td>
                 </tr>
                 <tr>
-                    <td>12:45 - 13:45</td>
-                    <td>AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)</td>
-                    <td>PI<br>(Manuel González Amate)</td>
-                    <td>APLWE<br>(Rafael Ernesto Escobar Zurita)</td>
-                    <td>SIOPR<br>(Manuel González Amate)</td>
+                    <td class="hora">12:45 - 13:45</td>
+                    <td class="mod-an06312">AN06312<br>(Rafael Ernesto Escobar Zurita)</td>
+                    <td rowspan="2" class="mod-serre">SERRE<br>(Francisco José Aranda Serrano)</td>
+                    <td class="mod-ip">PI<br>(Manuel González Amate)</td>
+                    <td rowspan="2" class="mod-aplwe">APLWE<br>(Rafael Ernesto Escobar Zurita)</td>
+                    <td class="mod-siopr">SIOPR<br>(Manuel González Amate)</td>
                 </tr>
                 <tr>
-                    <td>13:45 - 14:45</td>
-                    <td>IPE II<br>(Matilde Navarro León)</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)</td>
-                    <td>IP GM<br>(Clara Ruiz Roldán)</td>
-                    <td>APLWE<br>(Rafael Ernesto Escobar Zurita)</td>
-                    <td>SERRE<br>(Francisco José Aranda Serrano)</td>
+                    <td class="hora">13:45 - 14:45</td>
+                    <td class="mod-ipe">IPE II<br>(Matilde Navarro León)</td>
+                    <td class="mod-ip">IP GM<br>(Clara Ruiz Roldán)</td>
+                    <td class="mod-serre">SERRE<br>(Francisco José Aranda Serrano)</td>
                 </tr>
             </tbody>
         </table>
-    </section>
-</main>
+    </main>
 
-<footer>
-    <p>© 2026 Jesus Lama - Proyecto Desarrollo Web</p>
-</footer>
+    <footer class="franja-web">
+        <p>&copy; 2026 Mi Web Personal</p>
+    </footer>
 
 </body>
 </html>
