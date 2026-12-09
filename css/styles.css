@@ -627,3 +627,271 @@ body > footer:not(.franja-web) {
     border: 1px solid rgb(130, 130, 130);
     cursor: pointer;
 }
+
+
+/* ==========================================================================
+   10. ESTILOS VISTOSOS Y CON COLORES PARA LA SECCIÓN DEL RESTAURANTE
+   ========================================================================== */
+
+/* Fondo cálido con degradado suave en tonos crema y melocotón para el restaurante */
+body.tema-restaurante {
+    background: linear-gradient(135deg, rgb(255, 248, 240), rgb(253, 236, 220));
+    color: rgb(45, 30, 25);
+}
+
+/* Cabecera vistosa con degradado terracota, burdeos y dorado gastronómico */
+body.tema-restaurante > header {
+    background: linear-gradient(90deg, oklch(45% 0.16 25), oklch(55% 0.18 35), oklch(62% 0.16 55));
+    color: rgb(255, 255, 255);
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(120, 40, 20, 0.25);
+    border-bottom: 4px solid oklch(75% 0.16 75);
+}
+
+/* Título principal del restaurante con sombra sutil y tipografía elegante */
+body.tema-restaurante > header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Barra de navegación en tono verde oliva oscuro / bosque mediterráneo */
+body.tema-restaurante > nav {
+    background: linear-gradient(90deg, oklch(36% 0.09 145), oklch(42% 0.11 145));
+    padding: 12px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Lista horizontal centrada para los enlaces del restaurante */
+body.tema-restaurante > nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Botones de navegación tipo píldora con efecto hover dorado */
+body.tema-restaurante > nav a {
+    display: inline-block;
+    color: rgb(255, 250, 240);
+    background-color: rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 220, 150, 0.35);
+    transition: all 0.3s ease;
+}
+
+/* Efecto iluminado en tono dorado cálido al pasar el ratón por el menú */
+body.tema-restaurante > nav a:hover {
+    background-color: oklch(75% 0.16 75);
+    color: rgb(40, 20, 10);
+    transform: translateY(-2px);
+}
+
+/* Contenedor principal blanco marfil con borde superior colorido */
+body.tema-restaurante > main {
+    width: 92%;
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 32px;
+    background-color: rgb(255, 253, 249);
+    border-radius: 16px;
+    border-top: 6px solid oklch(55% 0.18 35);
+    box-shadow: 0 8px 24px rgba(130, 60, 25, 0.12);
+}
+
+/* Títulos principales de sección dentro del restaurante en color burdeos cálido */
+body.tema-restaurante h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+    color: oklch(45% 0.16 25);
+    border-bottom: 3px solid oklch(75% 0.16 75);
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+}
+
+/* Subtítulos de recetas y bloques en verde oliva mediterráneo */
+body.tema-restaurante h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    color: oklch(38% 0.11 145);
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+/* Párrafos dentro del restaurante con interlineado cómodo */
+body.tema-restaurante p {
+    line-height: 1.6;
+    margin-bottom: 14px;
+    color: rgb(60, 45, 38);
+}
+
+/* Enlaces internos del restaurante estilizados como etiquetas llamativas */
+body.tema-restaurante main a {
+    display: inline-block;
+    color: oklch(42% 0.16 25);
+    background-color: oklch(93% 0.05 65);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    border-left: 4px solid oklch(58% 0.18 35);
+    transition: all 0.25s ease;
+}
+
+/* Cambio de color al pasar el ratón por los enlaces de recetas o descarga */
+body.tema-restaurante main a:hover {
+    background-color: oklch(55% 0.18 35);
+    color: rgb(255, 255, 255);
+}
+
+/* Tarjetas coloridas para cada receta en el menú principal del restaurante */
+body.tema-restaurante article {
+    background: linear-gradient(135deg, rgb(255, 246, 235), rgb(254, 236, 216));
+    border: 1px solid oklch(84% 0.08 55);
+    border-left: 6px solid oklch(58% 0.18 35);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 10px rgba(150, 80, 30, 0.08);
+}
+
+/* Alterna el color del borde izquierdo en tarjetas pares para dar más variedad */
+body.tema-restaurante article:nth-of-type(even) {
+    background: linear-gradient(135deg, rgb(244, 250, 242), rgb(232, 244, 230));
+    border-color: oklch(82% 0.07 145);
+    border-left-color: oklch(45% 0.13 145);
+}
+
+/* Imágenes de platos y del local con marco decorativo y sombra */
+body.tema-restaurante img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 18px auto;
+    border-radius: 14px;
+    border: 4px solid oklch(78% 0.14 70);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Listas de ingredientes y pasos de elaboración con buen espaciado */
+body.tema-restaurante section ul,
+body.tema-restaurante section ol {
+    margin: 12px 0 18px 26px;
+    line-height: 1.7;
+}
+
+/* Elementos de lista con color de marcador temático */
+body.tema-restaurante section li {
+    margin-bottom: 6px;
+    color: rgb(50, 38, 32);
+}
+
+/* Bloque lateral aside con estilo de nota destacada en tono dorado suave */
+body.tema-restaurante aside {
+    background: linear-gradient(135deg, oklch(92% 0.08 80), oklch(88% 0.10 70));
+    border: 2px dashed oklch(55% 0.15 45);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-top: 24px;
+    color: rgb(55, 35, 15);
+}
+
+/* Tabla de horario del restaurante con cabecera terracota y filas alternas */
+body.tema-restaurante table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezados de la tabla de horarios del restaurante */
+body.tema-restaurante th {
+    background: linear-gradient(90deg, oklch(45% 0.16 25), oklch(55% 0.18 35));
+    color: rgb(255, 255, 255);
+    padding: 14px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+/* Celdas de la tabla de horarios del restaurante */
+body.tema-restaurante td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgb(235, 220, 205);
+    background-color: rgb(255, 252, 247);
+}
+
+/* Filas pares ligeramente sombreadas en tono crema */
+body.tema-restaurante tbody tr:nth-child(even) td {
+    background-color: rgb(252, 242, 230);
+}
+
+/* Formularios dentro del restaurante (reserva, contacto y reseña) con fondo cálido */
+body.tema-restaurante form {
+    background: linear-gradient(135deg, rgb(255, 245, 232), rgb(253, 235, 215));
+    border: 2px solid oklch(75% 0.14 60);
+    border-radius: 14px;
+    padding: 24px;
+    margin-top: 16px;
+}
+
+/* Campos de texto, selectores y áreas de texto de los formularios del restaurante */
+body.tema-restaurante input[type="text"],
+body.tema-restaurante select,
+body.tema-restaurante textarea {
+    width: 100%;
+    max-width: 520px;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 2px solid oklch(72% 0.11 55);
+    border-radius: 8px;
+    background-color: rgb(255, 255, 255);
+    font-size: 0.95rem;
+    color: rgb(40, 25, 20);
+}
+
+/* Resalte en borde dorado al hacer clic dentro de un campo del restaurante */
+body.tema-restaurante input[type="text"]:focus,
+body.tema-restaurante select:focus,
+body.tema-restaurante textarea:focus {
+    outline: none;
+    border-color: oklch(52% 0.18 30);
+    box-shadow: 0 0 6px rgba(200, 90, 30, 0.3);
+}
+
+/* Botones de envío llamativos en los formularios del restaurante */
+body.tema-restaurante input[type="submit"] {
+    background: linear-gradient(90deg, oklch(48% 0.17 28), oklch(58% 0.18 40));
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(160, 50, 20, 0.25);
+    transition: transform 0.2s ease;
+}
+
+/* Efecto de elevación al pasar el cursor sobre los botones del restaurante */
+body.tema-restaurante input[type="submit"]:hover {
+    transform: scale(1.03);
+}
+
+/* Pie de página del restaurante a juego con la cabecera terracota y borde dorado */
+body.tema-restaurante > footer {
+    background: linear-gradient(90deg, oklch(45% 0.16 25), oklch(55% 0.18 35));
+    color: rgb(255, 248, 240);
+    text-align: center;
+    padding: 18px;
+    margin-top: auto;
+    border-top: 4px solid oklch(75% 0.16 75);
+}
